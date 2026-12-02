@@ -260,6 +260,7 @@ RUN cd /usr/src/picolibc/picolibc-${PICOLIBC_TAG} && \
 RUN rm -rf /usr/src/picolibc
 
 # RIOT toolchains
+# WARNING: Update RIOT/dist/nix/toolchains.nix when updating this!
 ARG RIOT_TOOLCHAIN_GCC_VERSION=10.1.0
 ARG RIOT_TOOLCHAIN_PACKAGE_VERSION=18
 ARG RIOT_TOOLCHAIN_TAG=20200722112854-64162e7
@@ -331,4 +332,3 @@ ENV RIOTBUILD_BRANCH=$RIOTBUILD_BRANCH
 RUN echo "RIOTBUILD_VERSION=$RIOTBUILD_VERSION" > /etc/riotbuild
 RUN echo "RIOTBUILD_COMMIT=$RIOTBUILD_COMMIT" >> /etc/riotbuild
 RUN echo "RIOTBUILD_BRANCH=$RIOTBUILD_BRANCH" >> /etc/riotbuild
-
